@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><title>Ejercicio 1 - Javascript</title>
+<link rel="stylesheet" href="styles.css"></head>
+<body>
+<main>
+    <h1>Ejercicio 1 - Javascript</h1>
+    <div class="columnas">
+        <button onclick="Myfunction()">¿Entra un valor?</button>
+    </div>
+    <input type="number" id="input"></input>
+    <h3 id="resultado"></h3>
+	</main>
+    <script>
+        function Myfunction() {
+            let value = document.getElementById("input").value;
+            let result = "";
+        if(value > 99 && value < 300)
+	{
+		result = "Esta entre 100 y 300";
+	}
+	if(value > 499 && value < 801)
+	{
+		result = "Esta entre 500 y 800";
+	}
+	else
+	{
+		result = "Esta fuera de rango";
+	}
+            document.getElementById("resultado").innerHTML = result;
+        }
+    </script>
+</body>
